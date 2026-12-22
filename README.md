@@ -1,48 +1,53 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8A2BE2&width=435&lines=Bem-Vindos+ao+meu+perfil;" />
+<div align="center">
+
+<img alt="Giovana Medeiros - Java, Python, dados, automação e IA" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&height=60&lines=Giovana+Medeiros;Java+%7C+Python;Dados+%7C+Automa%C3%A7%C3%A3o+%7C+IA" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/yGiovana/yGiovana/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/yGiovana/yGiovana/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph"
-    src="https://raw.githubusercontent.com/yGiovana/yGiovana/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yGiovana/yGiovana/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yGiovana/yGiovana/output/pacman-contribution-graph.svg">
+  <img alt="Gráfico de contribuições em estilo Pac-Man" src="https://raw.githubusercontent.com/yGiovana/yGiovana/output/pacman-contribution-graph.svg">
 </picture>
 
-## 👩‍🦱 About Me
-
-Eu me chamo Giovana, tenho 19 anos, sou graduanda de **Sistemas de Informação**, na **Univeridade Federal do Sul e Sudeste do Pará.**              
-Tenho interesse na parte de desemvolvimento web, com foco no **Full Stack**, na **automatização** de tarefas, em **Cybersegurança** e no uso e criação de **Inteligência Artificial**.                                      
-Atualmente programo em **Python** e **Java** mas futuramente pretendo expandir meus conhecimentos de programação para a liguagem JavaScript. 
-
-## 📊 GitHub Profile Status
-
-<div align="left">
-  <img height="165" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api?username=yGiovana&rank_icon=github&show_icons=true&theme=radical&count_private=true"> <img height="180" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=yGiovana&layout=compact&theme=radical&count_private=true">
 </div>
 
+## 👾 Sobre mim
 
+Oi, eu sou a Giovana! Estudo **Sistemas de Informação** na **UNIFESSPA** (Universidade Federal do Sul e Sudeste do Pará), com formatura prevista para 2028.
 
-## 🚀 HardSkills
+- 🎯 Em busca do meu **primeiro estágio em tecnologia**
+- 📊 Bolsista da **PROEX/UNIFESSPA**, onde desenvolvo um painel de **BI** sobre o Programa de Bolsa Permanência
+- 🤖 Interesse em **análise de dados e BI**, **automação**, **inteligência artificial**, desenvolvimento full stack e cibersegurança
+- 🛠️ Instrutora no projeto de extensão de **montagem e manutenção de computadores**
+- 📢 Integrante do comitê de comunicação do **ramo estudantil IEEE UNIFESSPA**
 
+## 🕹️ Projetos
 
-<div align="left">
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="25" alt="java logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25" alt="python logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="25" alt="mysql logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="25" alt="postgresql logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="25" alt="git logo"  />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="25" alt="github logo"  />
-  <img width="8" />
-</div>
+| Projeto | O que é | Tecnologia |
+|---|---|---|
+| **Painel do Programa de Bolsa Permanência** | Painel de BI para analisar as autorizações de bolsas da UNIFESSPA, desenvolvido como bolsista da PROEX | Looker Studio, Google Sheets |
+| [jogo-xadrez](https://github.com/yGiovana/jogo-xadrez) | Xadrez no terminal com orientação a objetos (em desenvolvimento) | Java |
+| [jogo-de-advinhar](https://github.com/yGiovana/jogo-de-advinhar) | Jogo de adivinhar a palavra, letra por letra, com 5 chances | Python |
 
+## 🚀 Tecnologias
 
+**Programação**
 
+![Java](https://img.shields.io/badge/Java-8A2BE2?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-8A2BE2?style=for-the-badge&logo=python&logoColor=white)
 
+**Dados e BI**
 
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-8A2BE2?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-8A2BE2?style=for-the-badge&logo=googlesheets&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8A2BE2?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8A2BE2?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Automação e ferramentas**
+
+![n8n](https://img.shields.io/badge/n8n-8A2BE2?style=for-the-badge&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-8A2BE2?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-8A2BE2?style=for-the-badge&logo=linux&logoColor=white)
+
+## 💬 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-giovana--medeiros-8A2BE2?style=for-the-badge)](https://www.linkedin.com/in/giovana-medeiros-811b30362)
