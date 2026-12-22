@@ -16,9 +16,8 @@ Oi, eu sou a Giovana! Estudo **Sistemas de Informação** na **UNIFESSPA** (Univ
 
 - 🎯 Em busca do meu **primeiro estágio em tecnologia**
 - 📊 Bolsista da **PROEX/UNIFESSPA**, onde desenvolvo um painel de **BI** sobre o Programa de Bolsa Permanência
-- 🤖 Interesse em **análise de dados e BI**, **automação**, **inteligência artificial**, desenvolvimento full stack e cibersegurança
 - 🛠️ Instrutora no projeto de extensão de **montagem e manutenção de computadores**
-- 📢 Integrante do comitê de comunicação do **ramo estudantil IEEE UNIFESSPA**
+- 📢 Integrante do comitê de comunicação do **Ramo Estudantil IEEE UNIFESSPA**
 
 ## 🕹️ Projetos
 
